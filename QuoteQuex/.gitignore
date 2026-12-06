@@ -1,0 +1,18 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Secrets & environment files
+.env
+*.pem
+*.key
+
+# Build & Terraform artifacts
+__pycache__/
+*.pyc
+.terraform/
+*.tfstate
+*.tfstate.*
